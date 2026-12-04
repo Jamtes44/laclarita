@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Clarita — Comida Rápida en Sincelejo, Sucre</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'mustard': '#E5B22A',
+        'on-mustard': '#17130A',
+        'mustard-hover': '#F3BF38',
+        'on-mustard-hover': '#17130A',
+        'carbon': '#11100D',
+        'on-carbon': '#F7F3EA',
+        'carbon-surface': '#1A1814',
+        'on-carbon-surface': '#F7F3EA',
+        'carbon-card': '#24211B',
+        'on-carbon-card': '#F7F3EA',
+        'carbon-muted': '#D2C5AE',
+        'carbon-border': '#39342A',
+        'dark-primary': '#E5B22A',
+        'dark-on-primary': '#17130A',
+        'dark-primary-container': '#E5B22A',
+        'dark-on-primary-container': '#17130A',
+        'dark-secondary': '#E0C386',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#5A4616',
+        'dark-on-secondary-container': '#F7ECDE',
+        'dark-surface': '#17130A',
+        'dark-surface-container-low': '#1F1B12',
+        'dark-surface-container': '#241F16',
+        'dark-surface-container-high': '#2E2920',
+        'dark-surface-container-highest': '#39342A',
+        'dark-on-surface': '#EBE1D3',
+        'dark-on-surface-variant': '#D2C5AE',
+        'dark-outline': '#9B8F7A',
+        'dark-outline-variant': '#4F4634',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Hubot Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '2.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1.5px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '2px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '1.2px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '1.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '1.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Hubot+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .carbon-texture {
+      background-image:
+        linear-gradient(27deg, rgba(255, 255, 255, 0.03) 5px, transparent 5px),
+        linear-gradient(207deg, rgba(255, 255, 255, 0.03) 5px, transparent 5px),
+        linear-gradient(27deg, rgba(0, 0, 0, 0.35) 5px, transparent 5px),
+        linear-gradient(207deg, rgba(0, 0, 0, 0.35) 5px, transparent 5px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 10px, transparent 10px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 0, 10px -10px, 0 10px, 0 0;
+    }
+    .menu-panel.hidden{display:none!important}
+  </style>
+</head>
+<body class="bg-carbon text-on-carbon font-body antialiased selection:bg-mustard selection:text-on-mustard">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. HEADER FIJO -->
+    <header class="sticky top-0 z-50 bg-carbon carbon-texture border-b border-carbon-border">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-gutter-md flex items-center justify-between gap-gutter-md">
+        <!-- Logo -->
+        <a href="#inicio" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-mustard rounded-md shrink-0">
+          <img src="img/logo.jpg" alt="Logo La Clarita" class="w-10 h-10 md:w-12 md:h-12 rounded-full shrink-0 ring-1 ring-mustard/60">
+          <span class="flex flex-col leading-none">
+            <span class="font-headline text-title-lg uppercase text-on-carbon" data-design-text-token="title-lg">LA CLARITA</span>
+            <span class="hidden sm:block font-body text-label-sm uppercase text-carbon-muted" data-design-text-token="label-sm">Sincelejo</span>
+          </span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#carta" class="font-label text-label-lg uppercase text-on-carbon hover:text-mustard transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Carta</a>
+          <a href="#combos" class="font-label text-label-lg uppercase text-on-carbon hover:text-mustard transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Combos</a>
+          <a href="#nosotros" class="font-label text-label-lg uppercase text-on-carbon hover:text-mustard transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Nosotros</a>
+          <a href="#contacto" class="font-label text-label-lg uppercase text-on-carbon hover:text-mustard transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contacto</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="https://wa.me/573145894153" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-mustard text-on-mustard hover:bg-mustard-hover px-gutter-md py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mustard shrink-0">
+            <span data-design-text-token="label-lg">Pide tu domi</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md bg-carbon-card text-on-carbon border border-carbon-border hover:border-mustard hover:text-mustard transition-colors duration-state-change ease-state-change shrink-0">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden md:hidden border-t border-carbon-border bg-carbon-surface px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#carta" class="mobile-nav-link font-label text-label-lg uppercase text-on-carbon hover:text-mustard py-1" data-design-text-token="label-lg">Carta</a>
+          <a href="#combos" class="mobile-nav-link font-label text-label-lg uppercase text-on-carbon hover:text-mustard py-1" data-design-text-token="label-lg">Combos</a>
+          <a href="#nosotros" class="mobile-nav-link font-label text-label-lg uppercase text-on-carbon hover:text-mustard py-1" data-design-text-token="label-lg">Nosotros</a>
+          <a href="#contacto" class="mobile-nav-link font-label text-label-lg uppercase text-on-carbon hover:text-mustard py-1" data-design-text-token="label-lg">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO DIVIDIDO -->
+      <section id="inicio" class="bg-carbon carbon-texture border-b border-carbon-border">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-12 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg items-start">
+            <span class="font-label text-label-md uppercase text-mustard border border-mustard px-gutter-md py-1.5 rounded-full" data-design-text-token="label-md">
+              Sincelejo, Sucre
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-on-carbon text-balance" data-design-text-token="display-lg">
+              Cero presiones, somos tu nuevo spot favorito
+            </h1>
+            <p class="font-body text-body-lg text-carbon-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              Desgranados, salchipapas, hamburguesas, patacones y arepas hechos al momento. Pásate a parchar con tu gente o pide tu domi ya.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#carta" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-mustard text-on-mustard hover:bg-mustard-hover px-gutter-md py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Ver carta</span>
+              </a>
+              <a href="https://wa.me/573145894153" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-carbon-card text-on-carbon border border-carbon-border hover:border-mustard hover:text-mustard px-gutter-lg py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-carbon-border bg-carbon-surface aspect-[3/4] max-h-[580px] w-full">
+              <img src="img/03.jpg" alt="Cliente mordiendo una hamburguesa de La Clarita" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FAVORITOS (AMARILLO CON TEXTO NEGRO) -->
+      <section id="favoritos" class="bg-mustard text-on-mustard">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-on-mustard" data-design-text-token="label-md">Los más pedidos</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-mustard text-balance" data-design-text-token="display-md">
+                Favoritos de la casa
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-mustard max-w-md text-pretty" data-design-text-token="body-md">
+              ¿Salsita? ¡Toda! Estos tres no fallan cuando vienes con hambre de verdad.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-carbon text-on-carbon rounded-lg overflow-hidden flex flex-col h-full border border-carbon-border">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-carbon-surface">
+                <img src="img/07.jpg" loading="lazy" alt="Desgranado gratinado con maíz tierno servido en La Clarita" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                <header class="flex items-baseline justify-between gap-gutter-md">
+                  <h3 class="font-headline text-title-lg uppercase text-on-carbon" data-design-text-token="title-lg">Desgranado Mixto</h3>
+                  <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0" data-design-text-token="title-lg">$25.000</span>
+                </header>
+                <p class="font-body text-body-md text-carbon-muted text-pretty" data-design-text-token="body-md">
+                  Pechuga, lomo de cerdo, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-carbon text-on-carbon rounded-lg overflow-hidden flex flex-col h-full border border-carbon-border">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-carbon-surface">
+                <img src="img/06.jpg" loading="lazy" alt="Hamburguesa de La Clarita en pan brioche con ajonjolí negro" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                <header class="flex items-baseline justify-between gap-gutter-md">
+                  <h3 class="font-headline text-title-lg uppercase text-on-carbon" data-design-text-token="title-lg">Clarita Burguer</h3>
+                  <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0" data-design-text-token="title-lg">$21.000</span>
+                </header>
+                <p class="font-body text-body-md text-carbon-muted text-pretty" data-design-text-token="body-md">
+                  Pan brioche, doble carne de la casa, pechuga asada, tocineta, jamón, queso mozzarella, cebolla caramelizada y salsa de la casa.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-carbon text-on-carbon rounded-lg overflow-hidden flex flex-col h-full border border-carbon-border">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-carbon-surface">
+                <img src="img/01.jpg" loading="lazy" alt="Perro caliente con queso gratinado y salsas de la casa" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                <header class="flex items-baseline justify-between gap-gutter-md">
+                  <h3 class="font-headline text-title-lg uppercase text-on-carbon" data-design-text-token="title-lg">Perros calientes</h3>
+                  <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0" data-design-text-token="title-lg">desde $7.000</span>
+                </header>
+                <p class="font-body text-body-md text-carbon-muted text-pretty" data-design-text-token="body-md">
+                  Pan brioche, salchicha parrillada, queso, lechuga, papa ripio y salsa de la casa. Del clásico al ranchero.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CARTA CON PESTAÑAS (NEGRO FIBRA DE CARBONO) -->
+      <section id="carta" class="bg-carbon carbon-texture border-b border-carbon-border">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-mustard" data-design-text-token="label-md">Escoge tu antojo</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-carbon" data-design-text-token="display-md">
+                Nuestra Carta
+              </h2>
+            </div>
+            <a href="https://drive.google.com/file/d/1e1hZpORjVCQV6-1U43obGU7CuDJq3WBA/view" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-carbon-card text-mustard border border-mustard hover:bg-mustard hover:text-on-mustard px-gutter-lg py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change self-start md:self-auto shrink-0">
+              <span data-design-text-token="label-lg">Ver carta completa</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <!-- Tabs Component -->
+          <div class="flex flex-col gap-gutter-lg">
+            <div role="tablist" aria-label="Categorías de la carta" class="flex flex-wrap gap-gutter-sm border-b border-carbon-border pb-gutter-md">
+              <button role="tab" id="tab-desgranados" aria-selected="true" aria-controls="panel-desgranados" tabindex="0" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-mustard text-on-mustard font-label text-label-lg uppercase transition-colors"><span>Desgranados</span></button>
+              <button role="tab" id="tab-salchipapas" aria-selected="false" aria-controls="panel-salchipapas" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-carbon-card text-on-carbon-card border border-carbon-border hover:border-mustard font-label text-label-lg uppercase transition-colors"><span>Salchipapas</span></button>
+              <button role="tab" id="tab-hamburguesas" aria-selected="false" aria-controls="panel-hamburguesas" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-carbon-card text-on-carbon-card border border-carbon-border hover:border-mustard font-label text-label-lg uppercase transition-colors"><span>Hamburguesas</span></button>
+              <button role="tab" id="tab-patacones" aria-selected="false" aria-controls="panel-patacones" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-carbon-card text-on-carbon-card border border-carbon-border hover:border-mustard font-label text-label-lg uppercase transition-colors"><span>Patacones</span></button>
+              <button role="tab" id="tab-perros" aria-selected="false" aria-controls="panel-perros" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-carbon-card text-on-carbon-card border border-carbon-border hover:border-mustard font-label text-label-lg uppercase transition-colors"><span>Perros y sándwiches</span></button>
+              <button role="tab" id="tab-arepas" aria-selected="false" aria-controls="panel-arepas" tabindex="-1" class="menu-tab px-gutter-lg py-2.5 rounded-md bg-carbon-card text-on-carbon-card border border-carbon-border hover:border-mustard font-label text-label-lg uppercase transition-colors"><span>Arepas</span></button>
+            </div>
+            <div role="tabpanel" id="panel-desgranados" aria-labelledby="tab-desgranados" tabindex="0" class="menu-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choripollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$21.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Pechuga, chorizo picado, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Ranchero</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$22.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Salchicha ranchera, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De pollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$22.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Pechuga, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De lomo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$24.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Lomo de cerdo, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Mixto</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$25.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Pechuga, lomo de cerdo, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">La Clarita</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$30.000 – 50.000</span>
+                  </div>
+                  
+                  <p class="font-body text-body-sm text-carbon-muted">Pechuga, lomo, chorizo, butifarra, tocineta, maíz tierno, lechuga, queso mozzarella, papa ripio y salsa de la casa.</p>
+                </div>
+            </div>
+            <div role="tabpanel" id="panel-salchipapas" aria-labelledby="tab-salchipapas" tabindex="0" class="menu-panel hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Clásica</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$11.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $15.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, salchicha, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choripapa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$14.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $18.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, chorizo, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choributipapa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$16.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $20.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, chorizo, butifarra, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Ranchipapa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$17.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $21.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, salchicha ranchera, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choripollipapa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$18.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $22.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, chorizo, pechuga asada, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Pollipapa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$19.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinada $23.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Papas a la francesa, pechuga asada, lechuga, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+            </div>
+            <div role="tabpanel" id="panel-hamburguesas" aria-labelledby="tab-hamburguesas" tabindex="0" class="menu-panel hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De pollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$11.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $16.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, pechuga asada, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Clásica</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$12.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $17.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, carne de la casa, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Criolla</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$14.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $19.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, carne de la casa, huevo frito, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Ranchera</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$15.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $20.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, carne de la casa, salchicha ranchera, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Mixta</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$16.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $21.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, carne de la casa, pechuga asada, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Doble</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$17.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $22.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, doble carne de la casa, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Clarita Burguer</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$21.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $26.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, doble carne, pechuga asada, tocineta, jamón, queso mozzarella, lechuga, tomate, cebolla caramelizada, papa ripio y salsa de la casa.</p>
+                </div>
+                <p class="sm:col-span-2 lg:col-span-3 font-body text-body-sm text-carbon-muted">Combo: hamburguesa + papas + bebida de 250 ml.</p>
+            </div>
+            <div role="tabpanel" id="panel-patacones" aria-labelledby="tab-patacones" tabindex="0" class="menu-panel hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Clásico</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$11.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $15.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, salchicha, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De chorizo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$14.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $18.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, chorizo, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choributi</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$14.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $19.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, chorizo, butifarra, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De pollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$16.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $20.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, pechuga asada, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De lomo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$18.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $22.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, lomo de cerdo, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Mixto</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$20.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $24.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, pechuga asada, lomo de cerdo, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">La Clarita</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$26.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">Gratinado $30.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Patacón picado, pechuga, lomo, chorizo, butifarra, tocineta, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+            </div>
+            <div role="tabpanel" id="panel-perros" aria-labelledby="tab-perros" tabindex="0" class="menu-panel hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Perro clásico</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$7.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $11.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, salchicha parrillada, queso costeño, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Perro gemelo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$10.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $14.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, doble salchicha parrillada, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choriperro</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$11.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $15.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, chorizo, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Perro ranchero</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$12.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $16.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan brioche, salchicha ranchera, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Sándwich de pollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$13.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $17.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan, pechuga asada, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Sándwich de lomo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$15.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $19.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan, lomo de cerdo asado, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Sándwich mixto</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$16.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $20.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Pan, lomo de cerdo asado, pechuga asada, queso mozzarella, lechuga, papa ripio y salsa de la casa.</p>
+                </div>
+            </div>
+            <div role="tabpanel" id="panel-arepas" aria-labelledby="tab-arepas" tabindex="0" class="menu-panel hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De chorizo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$9.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $13.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, chorizo, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De butifarra</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$9.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $14.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, butifarra, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Choributi</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$10.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $14.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, chorizo, butifarra, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De pollo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$11.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $15.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, pechuga asada, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">De lomo</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$12.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $16.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, lomo de cerdo, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Ranchera</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$12.500</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $17.000</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, salchicha ranchera, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Mixta</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$13.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $17.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, pechuga asada, lomo de cerdo, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+                <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-2">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-title-lg uppercase text-on-carbon-card">Clari Arepa</h3>
+                    <span class="font-headline text-title-lg text-mustard tabular-nums shrink-0">$16.000</span>
+                  </div>
+                  <span class="block font-body text-body-sm text-carbon-muted tabular-nums text-right">En combo $20.500</span>
+                  <p class="font-body text-body-sm text-carbon-muted">Arepa asada, pechuga, lomo, chorizo, butifarra, queso costeño, papa ripio y salsa de la casa.</p>
+                </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. COMBOS (AMARILLO CON TEXTO NEGRO) -->
+      <section id="combos" class="bg-mustard text-on-mustard">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <div class="rounded-xl overflow-hidden border-2 border-carbon bg-carbon aspect-[4/3]">
+              <img src="img/04.jpg" loading="lazy" alt="Cliente con su combo y gaseosa en La Clarita" class="w-full h-full object-cover">
+            </div>
+          </div>
+          <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-gutter-lg items-start">
+            <span class="font-label text-label-md uppercase border border-on-mustard px-gutter-md py-1 rounded-full text-on-mustard" data-design-text-token="label-md">
+              Para ir a la fija
+            </span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-mustard text-balance" data-design-text-token="display-md">
+              Combos desde $16.000
+            </h2>
+            <p class="font-body text-body-lg text-on-mustard max-w-prose text-pretty" data-design-text-token="body-lg">
+              Hamburguesa + papas + bebida 250 ml. Sin enredos, pide tu domi ya o llégate directo al parche.
+            </p>
+            <a href="https://wa.me/573145894153" target="_blank" rel="noopener noreferrer" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-carbon text-on-carbon hover:bg-carbon-card px-gutter-lg py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Pide tu domi ya</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. NOSOTROS (NEGRO FIBRA DE CARBONO) -->
+      <section id="nosotros" class="bg-carbon carbon-texture border-b border-carbon-border">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg items-start">
+            <span class="font-label text-label-md uppercase text-mustard" data-design-text-token="label-md">Nosotros</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-carbon text-balance" data-design-text-token="display-md">
+              El spot del barrio Las Margaritas para parchar
+            </h2>
+            <p class="font-body text-body-lg text-carbon-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              En La Clarita se viene a comer sabroso y sin afanes. Mesas de madera, papel cuadriculado rojo, desgranados, salchipapas, hamburguesas, patacones y arepas bien servidas. ¿Salsita? ¡Toda! Pásate a parchar cuando quieras.
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-carbon-border bg-carbon-surface aspect-[4/3]">
+              <img src="img/02.jpg" loading="lazy" alt="Clienta disfrutando un asado en La Clarita" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. GALERÍA INSTAGRAM (AMARILLO CON TEXTO NEGRO) -->
+      <section id="galeria" class="bg-mustard text-on-mustard">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-on-mustard" data-design-text-token="label-md">En redes</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-mustard" data-design-text-token="display-md">
+                Parchando en @laclarita.col
+              </h2>
+            </div>
+            <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-carbon text-on-carbon hover:bg-carbon-card px-gutter-lg py-3.5 rounded-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change self-start md:self-auto shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-lg">Seguir a @laclarita.col</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" class="group rounded-lg overflow-hidden border-2 border-carbon bg-carbon aspect-square block">
+              <img src="img/09.jpg" loading="lazy" alt="Hamburguesa con papas y salsas de la casa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+            </a>
+            <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" class="group rounded-lg overflow-hidden border-2 border-carbon bg-carbon aspect-square block">
+              <img src="img/08.jpg" loading="lazy" alt="Papas a la francesa recién fritas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+            </a>
+            <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" class="group rounded-lg overflow-hidden border-2 border-carbon bg-carbon aspect-square block">
+              <img src="img/10.jpg" loading="lazy" alt="Desgranado con mucha salsa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+            </a>
+            <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" class="group rounded-lg overflow-hidden border-2 border-carbon bg-carbon aspect-square block">
+              <img src="img/12.jpg" loading="lazy" alt="Preparando la hamburguesa clásica" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CONTACTO (NEGRO FIBRA DE CARBONO) -->
+      <section id="contacto" class="bg-carbon carbon-texture border-b border-carbon-border">
+        <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-14 md:py-20 flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-mustard" data-design-text-token="label-md">Pásate o pide</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-on-carbon" data-design-text-token="display-md">
+              Contacto y Ubicación
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Dirección -->
+            <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-md text-mustard" aria-hidden="true">location_on</span>
+              <h3 class="font-headline text-title-lg uppercase text-on-carbon-card" data-design-text-token="title-lg">Dónde estamos</h3>
+              <p class="font-body text-body-md text-carbon-muted text-pretty" data-design-text-token="body-md">
+                Barrio Las Margaritas, frente a SuperGiros, Sincelejo
+              </p>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md justify-between h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-mustard" aria-hidden="true">call</span>
+                <h3 class="font-headline text-title-lg uppercase text-on-carbon-card" data-design-text-token="title-lg">WhatsApp</h3>
+                <p class="font-headline text-headline-sm text-on-carbon-card tabular-nums" data-design-text-token="headline-sm">
+                  314 589 4153
+                </p>
+              </div>
+              <a href="https://wa.me/573145894153" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-mustard hover:text-mustard-hover inline-flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-lg">Escribir ahora</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+
+            <!-- Horario (marcador editable) -->
+            <div class="bg-carbon-card border border-carbon-border rounded-lg p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-headline-md text-mustard" aria-hidden="true">schedule</span>
+              <h3 class="font-headline text-title-lg uppercase text-on-carbon-card" data-design-text-token="title-lg">Horario</h3>
+              <p class="font-body text-body-md text-carbon-muted text-pretty" data-design-text-token="body-md">
+                [Horario de atención por confirmar]
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-carbon carbon-texture">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-12 py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <a href="#inicio" class="inline-flex items-center gap-gutter-sm">
+          <img src="img/logo.jpg" alt="Logo La Clarita" class="w-12 h-12 rounded-full ring-1 ring-mustard/60">
+          <span class="font-headline text-title-lg uppercase text-on-carbon" data-design-text-token="title-lg">LA CLARITA</span>
+        </a>
+
+        <a href="https://www.instagram.com/laclarita.col/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-mustard hover:text-mustard-hover transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          <span data-design-text-token="label-lg">@laclarita.col</span>
+        </a>
+
+        <p class="font-body text-body-sm text-carbon-muted text-center md:text-right" data-design-text-token="body-sm">
+          LA CLARITA — Sincelejo, Sucre. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuToggle && mobileMenu && menuIcon) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = !mobileMenu.classList.contains('hidden');
+          if (isOpen) {
+            mobileMenu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          } else {
+            mobileMenu.classList.remove('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuIcon.textContent = 'close';
+          }
+        });
+
+        var mobileLinks = mobileMenu.querySelectorAll('.mobile-nav-link');
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.menu-tab'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.menu-panel'));
+
+      function activateTab(tab) {
+        var targetId = tab.getAttribute('aria-controls');
+        tabs.forEach(function (t) {
+          var isTarget = t === tab;
+          t.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+          t.setAttribute('tabindex', isTarget ? '0' : '-1');
+          if (isTarget) {
+            t.classList.remove('bg-carbon-card', 'text-on-carbon-card', 'border', 'border-carbon-border');
+            t.classList.add('bg-mustard', 'text-on-mustard');
+          } else {
+            t.classList.remove('bg-mustard', 'text-on-mustard');
+            t.classList.add('bg-carbon-card', 'text-on-carbon-card', 'border', 'border-carbon-border');
+          }
+        });
+
+        panels.forEach(function (panel) {
+          if (panel.id === targetId) {
+            panel.classList.remove('hidden');
+            panel.classList.add("grid");
+          } else {
+            panel.classList.add('hidden');
+            panel.classList.remove('flex', 'grid');
+          }
+        });
+      }
+
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          activateTab(tab);
+        });
+        tab.addEventListener('keydown', function (e) {
+          var nextIndex = null;
+          if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+          if (e.key === 'Home') nextIndex = 0;
+          if (e.key === 'End') nextIndex = tabs.length - 1;
+          if (nextIndex !== null) {
+            e.preventDefault();
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
